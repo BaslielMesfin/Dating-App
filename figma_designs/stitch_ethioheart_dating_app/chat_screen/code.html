@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-container-low": "#f6f3f2",
+                "outline": "#8e6f71",
+                "inverse-surface": "#313030",
+                "on-secondary-fixed": "#400014",
+                "on-tertiary-container": "#fffbff",
+                "background": "#fcf9f8",
+                "tertiary-container": "#846f75",
+                "surface-tint": "#ba1340",
+                "surface-container-high": "#eae7e7",
+                "on-tertiary-fixed": "#25181d",
+                "on-tertiary-fixed-variant": "#534248",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-container": "#fffbff",
+                "tertiary-fixed-dim": "#d9c0c7",
+                "tertiary-fixed": "#f6dce3",
+                "on-primary-fixed": "#40000f",
+                "on-error-container": "#93000a",
+                "primary-container": "#da3054",
+                "primary-fixed": "#ffdadb",
+                "secondary-container": "#ff8fa3",
+                "surface-bright": "#fcf9f8",
+                "secondary": "#9b4053",
+                "on-secondary": "#ffffff",
+                "error": "#ba1a1a",
+                "on-primary": "#ffffff",
+                "inverse-on-surface": "#f3f0ef",
+                "on-surface": "#1c1b1b",
+                "on-primary-fixed-variant": "#91002d",
+                "outline-variant": "#e2bec0",
+                "tertiary": "#6a575d",
+                "on-background": "#1c1b1b",
+                "surface-container-highest": "#e5e2e1",
+                "on-secondary-fixed-variant": "#7d283c",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "on-surface-variant": "#5a4042",
+                "surface-container": "#f0eded",
+                "surface-variant": "#e5e2e1",
+                "surface-dim": "#dcd9d9",
+                "primary-fixed-dim": "#ffb2b8",
+                "inverse-primary": "#ffb2b8",
+                "surface": "#fcf9f8",
+                "secondary-fixed": "#ffd9dd",
+                "secondary-fixed-dim": "#ffb2bd",
+                "error-container": "#ffdad6",
+                "on-secondary-container": "#792539",
+                "primary": "#b60e3d"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-margin": "20px",
+                "stack-lg": "48px",
+                "stack-sm": "8px",
+                "stack-md": "24px",
+                "gutter": "16px"
+        },
+        "fontFamily": {
+                "display-lg": [
+                        "Bricolage Grotesque"
+                ],
+                "headline-lg-mobile": [
+                        "Bricolage Grotesque"
+                ],
+                "body-sm": [
+                        "Hanken Grotesk"
+                ],
+                "body-md": [
+                        "Hanken Grotesk"
+                ],
+                "headline-lg": [
+                        "Bricolage Grotesque"
+                ],
+                "label-bold": [
+                        "Hanken Grotesk"
+                ]
+        },
+        "fontSize": {
+                "display-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.03em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "24px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "28px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-bold": [
+                        "12px",
+                        {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-background to-secondary-fixed/30 text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar (Customized for Chat) -->
+<header class="bg-surface/90 backdrop-blur-sm flex justify-between items-center px-[20px] py-4 w-full sticky top-0 z-10 border-b border-surface-container-high">
+<button class="text-on-surface hover:bg-surface-container-low transition-colors rounded-full p-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Lexi</h1>
+<div class="flex items-center gap-1 bg-surface-container-high rounded-full px-2 py-0.5 mt-1">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-label-bold text-label-bold text-on-surface">87% Match</span>
+</div>
+</div>
+<button class="text-on-surface hover:bg-surface-container-low transition-colors rounded-full p-2">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Chat Canvas -->
+<main class="flex-1 overflow-y-auto px-[20px] py-stack-md flex flex-col gap-stack-sm">
+<!-- Timestamp -->
+<div class="text-center w-full my-2">
+<span class="font-label-bold text-label-bold text-on-surface-variant">Today, 2:45 PM</span>
+</div>
+<!-- Received Message -->
+<div class="flex items-end gap-2 max-w-[85%] self-start">
+<img alt="Profile picture of Lexi" class="w-8 h-8 rounded-full object-cover" data-alt="A close-up portrait of a young woman with vibrant orange hair, bathed in warm, golden-hour sunlight. The image has a soft, aesthetic quality fitting a premium dating app profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlgTRP3rUYbUIOrOtqRkrnFnDqCG-1Zid3WE_cTPOr_my7aSsrucG08vtwHn0hBTWNBjBFeHkRtZxBHHO07UCepriaWqnQp4Wkv7Uj2730UQVim96hlUCaEZAe-4mrzgcCpaCiGozHrxTWhV99UCiRHQfgR7aFg-TppJq22HfOb77VYqGu8cxtbbu-uE-d0PDUfFs93NC0svchkfwVx9I47lRppAFeWR8CBRjGnyf9DM2UEVwaRUaUXUOMMJnLjMTiQeXQ1h3Vbis"/>
+<div class="bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 rounded-2xl rounded-bl-sm shadow-[0_4px_15px_rgba(0,0,0,0.05)]">
+                Hey! I saw your answer on the communication prompt. Very interesting.
+            </div>
+</div>
+<!-- Sent Message -->
+<div class="flex items-end gap-2 max-w-[85%] self-end">
+<div class="bg-gradient-to-br from-primary-container to-secondary-container text-on-primary-container font-body-md text-body-md px-4 py-3 rounded-2xl rounded-br-sm shadow-[0_4px_15px_rgba(218,48,84,0.15)]">
+                Haha, thanks! I really value open communication over passive hints. What about you?
+            </div>
+</div>
+<!-- Received Message -->
+<div class="flex items-end gap-2 max-w-[85%] self-start mt-stack-sm">
+<img alt="Profile picture of Lexi" class="w-8 h-8 rounded-full object-cover" data-alt="A close-up portrait of a young woman with vibrant orange hair, bathed in warm, golden-hour sunlight. The image has a soft, aesthetic quality fitting a premium dating app profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbFaDgau2qg9C2muauu12h_Z81QMxfLdSOE97MqdOP_EfgNm0OQoeXmKLTy-xRP-2RA0OtWVXeCl_ZYDXMWBQkA3htxj9JfLoMhGrt7DnjIngDKKRulNhWNJJ5XG7OIsWIgIhpXnGD0Z0v1xkysGe6YPWN1vaFmiRxRgfU60ukYfAH45xKGxQ4e6NzhcMK2pN0GLhYFbpfPr1QktzcLRGNj4pzyCTj7L9t0U0rl0Zmh4sp2CqU-cFvxormR43PwqDMJa54QzLzFDI"/>
+<div class="bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 rounded-2xl rounded-bl-sm shadow-[0_4px_15px_rgba(0,0,0,0.05)]">
+                Same here. Though I'm definitely more reflective than active. Takes me a minute to process things before I speak.
+            </div>
+</div>
+<!-- Sent Message -->
+<div class="flex items-end gap-2 max-w-[85%] self-end mt-stack-sm">
+<div class="bg-gradient-to-br from-primary-container to-secondary-container text-on-primary-container font-body-md text-body-md px-4 py-3 rounded-2xl rounded-br-sm shadow-[0_4px_15px_rgba(218,48,84,0.15)]">
+                That makes sense based on our loveprints. Balances things out nicely!
+            </div>
+</div>
+<!-- Typing Indicator (Simulated) -->
+<div class="flex items-end gap-2 max-w-[85%] self-start mt-2">
+<img alt="Profile picture of Lexi" class="w-8 h-8 rounded-full object-cover" data-alt="A close-up portrait of a young woman with vibrant orange hair, bathed in warm, golden-hour sunlight. The image has a soft, aesthetic quality fitting a premium dating app profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAovahHco0bUUCa6SYliDmrW402xcnNjiV-v5UXHA7FSEDojxMyGzhrao4Y7soQ_jX_sqlnFrBbSsTXOx_tYxJDcri3eAGsZlJjrKEty8FynmwzSqHX3G0n62uz88ThxUyBjMPwFF8VNtZwKFCtZdHvo35zBnZUtC99NsoQdmXUHwwySLqJ4aBX-2VdKMtALYXjl0EC5aiG16TaYq9LPkrDAsoX1ic4EFoMPBS-6K8wjrknkBKlT3In1p1gDNPu0w-bkFa11ItWiPQ"/>
+<div class="bg-surface-container-high px-4 py-3 rounded-2xl rounded-bl-sm flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-on-surface-variant animate-pulse"></div>
+<div class="w-2 h-2 rounded-full bg-on-surface-variant animate-pulse delay-75"></div>
+<div class="w-2 h-2 rounded-full bg-on-surface-variant animate-pulse delay-150"></div>
+</div>
+</div>
+</main>
+<!-- Chat Input Area -->
+<div class="p-[20px] bg-surface/90 backdrop-blur-sm border-t border-surface-container-high pb-8">
+<div class="flex items-center gap-3 bg-surface-container-low rounded-[24px] px-4 py-2 focus-within:ring-2 focus-within:ring-primary-container/50 transition-all">
+<button class="text-on-surface-variant hover:text-primary transition-colors flex-shrink-0">
+<span class="material-symbols-outlined">add_photo_alternate</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/50 px-2 py-2" placeholder="Type a message..." type="text"/>
+<button class="text-on-surface-variant hover:text-primary transition-colors flex-shrink-0">
+<span class="material-symbols-outlined">mood</span>
+</button>
+<button class="bg-gradient-to-br from-primary-container to-secondary-container text-on-primary-container rounded-full p-2 flex items-center justify-center hover:opacity-90 transition-opacity ml-1 shadow-[0_4px_10px_rgba(218,48,84,0.2)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</div>
+</body></html>

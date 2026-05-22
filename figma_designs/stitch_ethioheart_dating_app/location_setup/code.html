@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Location Setup - Nectar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb2bd",
+                        "secondary-container": "#ff8fa3",
+                        "primary-fixed-dim": "#ffb2b8",
+                        "primary": "#b60e3d",
+                        "inverse-primary": "#ffb2b8",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#7d283c",
+                        "on-secondary-fixed": "#400014",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-surface": "#313030",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#40000f",
+                        "surface-container-highest": "#e5e2e1",
+                        "secondary-fixed": "#ffd9dd",
+                        "on-tertiary-container": "#fffbff",
+                        "surface": "#fcf9f8",
+                        "on-primary-fixed-variant": "#91002d",
+                        "surface-container": "#f0eded",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "surface-container-high": "#eae7e7",
+                        "outline-variant": "#e2bec0",
+                        "on-secondary-container": "#792539",
+                        "on-tertiary-fixed": "#25181d",
+                        "primary-container": "#da3054",
+                        "secondary": "#9b4053",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#ffdadb",
+                        "tertiary-container": "#846f75",
+                        "surface-bright": "#fcf9f8",
+                        "surface-tint": "#ba1340",
+                        "outline": "#8e6f71",
+                        "on-primary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#5a4042",
+                        "tertiary-fixed-dim": "#d9c0c7",
+                        "on-tertiary-fixed-variant": "#534248",
+                        "on-surface": "#1c1b1b",
+                        "tertiary": "#6a575d",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-low": "#f6f3f2",
+                        "on-primary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed": "#f6dce3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-sm": "8px",
+                        "stack-lg": "48px",
+                        "container-margin": "20px",
+                        "gutter": "16px",
+                        "safe": "max(env(safe-area-inset-bottom), 20px)",
+                        "safe-top": "max(env(safe-area-inset-top), 20px)"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Hanken Grotesk"],
+                        "headline-lg": ["Bricolage Grotesque"],
+                        "display-lg": ["Bricolage Grotesque"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-sm": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Bricolage Grotesque"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg": ["40px", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom hide scrollbar for clean UI */
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- Linear Flow Header (Nav Suppressed) -->
+<header class="pt-safe-top px-container-margin py-4 flex flex-col gap-4 bg-surface/80 backdrop-blur-md sticky top-0 z-40">
+<div class="flex items-center">
+<button class="p-2 -ml-2 text-on-surface hover:bg-surface-container-low rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-[3px] bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container w-[40%] rounded-full shadow-[0_0_10px_rgba(182,14,61,0.5)]"></div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 px-container-margin py-stack-md flex flex-col gap-stack-lg overflow-y-auto pb-32">
+<!-- Header Text -->
+<section class="flex flex-col gap-stack-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Where are you located?</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">We use this to find compatible matches and suggest local experiences.</p>
+</section>
+<!-- Form Inputs -->
+<section class="flex flex-col gap-stack-md">
+<!-- City Input -->
+<div class="flex flex-col gap-2">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider pl-1">City</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors">location_city</span>
+<input class="w-full bg-surface-container-lowest border-none rounded-2xl py-4 pl-12 pr-4 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary/20 outline-none shadow-[0_8px_24px_rgba(0,0,0,0.02)] placeholder:text-surface-dim transition-all" placeholder="e.g. Addis Ababa" type="text"/>
+</div>
+</div>
+<!-- Country Dropdown -->
+<div class="flex flex-col gap-2">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider pl-1">Country</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors">public</span>
+<select class="w-full bg-surface-container-lowest border-none rounded-2xl py-4 pl-12 pr-10 font-body-md text-body-md text-on-surface appearance-none focus:ring-2 focus:ring-primary/20 outline-none shadow-[0_8px_24px_rgba(0,0,0,0.02)] transition-all">
+<option disabled="" selected="" value="">Select a country</option>
+<option value="et">Ethiopia</option>
+<option value="ke">Kenya</option>
+<option value="rw">Rwanda</option>
+<option value="us">United States</option>
+<option value="uk">United Kingdom</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Lifestyle Status Cards -->
+<section class="flex flex-col gap-4">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider pl-1 mb-1">My Lifestyle</label>
+<!-- Active Card: I'm based here -->
+<button class="w-full flex items-center gap-4 p-5 rounded-[24px] bg-surface-container-lowest border border-primary/30 shadow-[0_20px_40px_rgba(182,14,61,0.08)] transition-all text-left relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/10 to-transparent opacity-100"></div>
+<div class="w-14 h-14 rounded-full bg-primary-container/20 flex items-center justify-center text-primary shrink-0 relative z-10 shadow-inner">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_pin</span>
+</div>
+<div class="flex flex-col gap-1 relative z-10 flex-1">
+<span class="font-headline-lg-mobile text-[18px] leading-tight text-on-surface">I'm based here</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">This is my primary, settled residence.</span>
+</div>
+<div class="relative z-10 text-primary bg-surface-container-lowest rounded-full shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</button>
+<!-- Inactive Card: I move around -->
+<button class="w-full flex items-center gap-4 p-5 rounded-[24px] bg-surface-container-lowest border border-surface-container hover:border-outline-variant/50 shadow-[0_8px_24px_rgba(0,0,0,0.02)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.04)] transition-all text-left group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low group-hover:bg-primary/5 flex items-center justify-center text-on-surface-variant group-hover:text-primary shrink-0 transition-colors">
+<span class="material-symbols-outlined">flight_takeoff</span>
+</div>
+<div class="flex flex-col gap-1 flex-1">
+<span class="font-headline-lg-mobile text-[18px] leading-tight text-on-surface">I move around</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">I frequently travel or split my time.</span>
+</div>
+<div class="text-surface-dim group-hover:text-outline-variant transition-colors">
+<span class="material-symbols-outlined">radio_button_unchecked</span>
+</div>
+</button>
+<!-- Inactive Card: Open to relocate -->
+<button class="w-full flex items-center gap-4 p-5 rounded-[24px] bg-surface-container-lowest border border-surface-container hover:border-outline-variant/50 shadow-[0_8px_24px_rgba(0,0,0,0.02)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.04)] transition-all text-left group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low group-hover:bg-primary/5 flex items-center justify-center text-on-surface-variant group-hover:text-primary shrink-0 transition-colors">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<div class="flex flex-col gap-1 flex-1">
+<span class="font-headline-lg-mobile text-[18px] leading-tight text-on-surface">Open to relocate</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Willing to move for the right connection.</span>
+</div>
+<div class="text-surface-dim group-hover:text-outline-variant transition-colors">
+<span class="material-symbols-outlined">radio_button_unchecked</span>
+</div>
+</button>
+</section>
+<!-- Breathing Room Spacer -->
+<div class="h-8"></div>
+</main>
+<!-- Fixed Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full px-container-margin pb-safe pt-8 bg-gradient-to-t from-surface via-surface/95 to-transparent z-50 pointer-events-none">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container hover:from-on-primary-fixed-variant hover:to-primary text-on-primary font-headline-lg-mobile text-[18px] py-4 rounded-full shadow-[0_12px_24px_rgba(182,14,61,0.25)] transition-all active:scale-[0.98] flex items-center justify-center gap-2 pointer-events-auto mb-4">
+            Continue
+            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</body></html>

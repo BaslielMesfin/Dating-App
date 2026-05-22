@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Full Profile View - Nectar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-container-low": "#f6f3f2",
+                "outline": "#8e6f71",
+                "inverse-surface": "#313030",
+                "on-secondary-fixed": "#400014",
+                "on-tertiary-container": "#fffbff",
+                "background": "#fcf9f8",
+                "tertiary-container": "#846f75",
+                "surface-tint": "#ba1340",
+                "surface-container-high": "#eae7e7",
+                "on-tertiary-fixed": "#25181d",
+                "on-tertiary-fixed-variant": "#534248",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-container": "#fffbff",
+                "tertiary-fixed-dim": "#d9c0c7",
+                "tertiary-fixed": "#f6dce3",
+                "on-primary-fixed": "#40000f",
+                "on-error-container": "#93000a",
+                "primary-container": "#da3054",
+                "primary-fixed": "#ffdadb",
+                "secondary-container": "#ff8fa3",
+                "surface-bright": "#fcf9f8",
+                "secondary": "#9b4053",
+                "on-secondary": "#ffffff",
+                "error": "#ba1a1a",
+                "on-primary": "#ffffff",
+                "inverse-on-surface": "#f3f0ef",
+                "on-surface": "#1c1b1b",
+                "on-primary-fixed-variant": "#91002d",
+                "outline-variant": "#e2bec0",
+                "tertiary": "#6a575d",
+                "on-background": "#1c1b1b",
+                "surface-container-highest": "#e5e2e1",
+                "on-secondary-fixed-variant": "#7d283c",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "on-surface-variant": "#5a4042",
+                "surface-container": "#f0eded",
+                "surface-variant": "#e5e2e1",
+                "surface-dim": "#dcd9d9",
+                "primary-fixed-dim": "#ffb2b8",
+                "inverse-primary": "#ffb2b8",
+                "surface": "#fcf9f8",
+                "secondary-fixed": "#ffd9dd",
+                "secondary-fixed-dim": "#ffb2bd",
+                "error-container": "#ffdad6",
+                "on-secondary-container": "#792539",
+                "primary": "#b60e3d"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px",
+                "2xl": "1rem",
+                "3xl": "1.5rem"
+        },
+        "spacing": {
+                "container-margin": "20px",
+                "container-padding-mobile": "20px",
+                "container-padding-desktop": "40px",
+                "stack-lg": "48px",
+                "stack-sm": "8px",
+                "stack-md": "24px",
+                "gutter": "16px"
+        },
+        "fontFamily": {
+                "display-lg": [
+                        "Bricolage Grotesque"
+                ],
+                "headline-lg-mobile": [
+                        "Bricolage Grotesque"
+                ],
+                "body-sm": [
+                        "Hanken Grotesk"
+                ],
+                "body-md": [
+                        "Hanken Grotesk"
+                ],
+                "body-lg": [
+                        "Hanken Grotesk"
+                ],
+                "headline-lg": [
+                        "Bricolage Grotesque"
+                ],
+                "headline-xl": [
+                        "Bricolage Grotesque"
+                ],
+                "label-sm": [
+                        "Hanken Grotesk"
+                ],
+                "label-md": [
+                        "Hanken Grotesk"
+                ],
+                "label-bold": [
+                        "Hanken Grotesk"
+                ]
+        },
+        "fontSize": {
+                "display-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.03em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "headline-xl": ["40px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                "headline-lg-mobile": [
+                        "24px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                "headline-lg": [
+                        "28px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "700" }],
+                "label-bold": [
+                        "12px",
+                        {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-background via-surface-container-low to-surface-container text-on-background font-body-md antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-transparent docked full-width top-0 z-40 sticky">
+<div class="flex justify-between items-center px-container-padding-mobile py-4 w-full">
+<button aria-label="Back" class="text-primary hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Nectar</h1>
+<button aria-label="More options" class="text-on-surface-variant hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-md mx-auto relative px-container-padding-mobile space-y-stack-md">
+<!-- Hero Photo Section -->
+<section class="relative w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-xl">
+<img alt="Nico" class="w-full h-full object-cover" data-alt="A cinematic portrait of a young woman with natural makeup and messy wavy hair, wearing a stylish leather jacket, standing in a softly lit urban street at night. Warm streetlights create a moody, romantic, and modern editorial aesthetic with deep plum and terracotta undertones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJpVWxLhHeHtlu7to7EYFZo4CdXWSsQvJWSCdORRhXkeG1EAZ99YW6f4zuJRtnbfvjiJY9302f8u0UU_ZiwNHIzAySqj6Mh7BgZAbL2y-yHZ1gwjczFtRWmFaN_PsrtZjWlxZ_Ot1G0pY7NIhY-q9iG0dAFx1JuP6O9DzWlhtts2O8LNuzITqQsEE4On-2vTq4Pu5PpcjNPAkU3sH0TC7PddVeXsb01vCabrA42QwSWDCJY-QyomuO8aTGgxMG9rS_HU_oO6Gmbk8"/>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<!-- Profile Info Overlay -->
+<div class="absolute bottom-0 left-0 w-full p-6 flex justify-between items-end">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-white flex items-baseline gap-2">
+                        Nico <span class="font-body-lg text-body-lg text-white/80 font-normal">26</span>
+</h2>
+<p class="font-body-md text-body-md text-white/90 mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        Los Angeles
+                    </p>
+<p class="font-body-md text-body-md text-white/80 mt-1 text-sm">Female • 5'7" • Straight</p>
+</div>
+<div class="bg-white/20 backdrop-blur-md rounded-full px-4 py-2 border border-white/30 flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-green-400"></span>
+<span class="font-label-md text-label-md text-white">Online</span>
+</div>
+</div>
+<!-- Relationship Goal Badge -->
+<div class="absolute top-4 right-4 bg-primary-container text-on-primary-container px-3 py-1.5 rounded-full font-label-sm text-label-sm flex items-center gap-1 shadow-lg">
+<span class="material-symbols-outlined text-[14px]" data-icon="favorite">favorite</span>
+                Serious Relationship
+            </div>
+</section>
+<!-- Personality Section -->
+<section class="bg-surface rounded-3xl p-6 shadow-sm border border-outline-variant/30">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">The Giver</h3>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm font-bold tracking-widest">INFJ</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Quietly intense and deeply empathetic. Nico values genuine connections and seeks meaning in every interaction. Expect thoughtful conversations and a partner who truly listens.
+            </p>
+</section>
+<!-- Compatibility Breakdown -->
+<section class="bg-surface rounded-3xl p-6 shadow-sm border border-outline-variant/30">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-6">Compatibility with you</h3>
+<div class="space-y-6">
+<!-- Stat 1 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-2">
+<span class="text-on-surface">Communication</span>
+<span class="text-primary">92%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary-container w-[92%] rounded-full"></div>
+</div>
+</div>
+<!-- Stat 2 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-2">
+<span class="text-on-surface">Values</span>
+<span class="text-primary">85%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary-container w-[85%] rounded-full"></div>
+</div>
+</div>
+<!-- Stat 3 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-2">
+<span class="text-on-surface">Energy</span>
+<span class="text-primary">78%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary-container w-[78%] rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary Photo Grid -->
+<section class="grid grid-cols-2 gap-4">
+<div class="aspect-square rounded-3xl overflow-hidden relative shadow-sm">
+<img alt="Nico laughing" class="w-full h-full object-cover" data-alt="A candid, warm portrait of a young woman laughing in a sunny cafe, holding a ceramic coffee cup. Soft natural light, modern casual aesthetic, terracotta and cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBedpUP1xRwCfkldY83aY-YmOcE-xYpbgcPLB_ve6O8kubpsZUgwJaIjP4mtfpo4oIRTr9xyrPbHkMJPEQHoyEDUbOKSdFcB-2RtdtHeeCt2rxBLv2vhfVVQH2NxZPw-DMDsq1wyW77icQ2MY0mHWA0Onm1BGETmsEA-HFKJA5OO0ekKrZUtE1gPq4iZen8zsEC9RFBuIXNRAdny4eBt0ovDtieEtm0QakAkLlZdpLZCF_QWwKujTqHL8PYBiSDhrYjyj8wT1t3rng"/>
+</div>
+<div class="aspect-square rounded-3xl overflow-hidden relative shadow-sm">
+<img alt="Nico outdoors" class="w-full h-full object-cover" data-alt="A lifestyle shot of a young woman outdoors at sunset, wearing a vintage dress, walking through a field of tall grass. Golden hour lighting, warm earthy color palette, cinematic mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq0wt0whzj432Pkl7yScyjRXZwAbMdvqCf_O369_264XKR_QtZmK-KewNVJ2qmm-39_rOoNhGTJPo8LNgKhFi2FzcLrpc3IN6O_toMhrsK5inLOSLRsINA2I21CR664G_maQcR5U4B7SfV5CLb6v2BHNcJqIjfbL1pCG4JRHpelrU8HYris_1bAEX8rKB_LleGbn3sruMUTwaIC_X-93XuvFOsyTcxIoONkYhHszkESTMuUKlawROUr7gu0WDaPj4-0XFJowfQYh4"/>
+</div>
+</section>
+<!-- Interests -->
+<section class="space-y-4">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider pl-2">Interests</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface px-4 py-2 rounded-full font-label-md text-label-md text-on-surface border border-outline-variant/50 shadow-sm">Photography</span>
+<span class="bg-surface px-4 py-2 rounded-full font-label-md text-label-md text-on-surface border border-outline-variant/50 shadow-sm">Vintage Fashion</span>
+<span class="bg-surface px-4 py-2 rounded-full font-label-md text-label-md text-on-surface border border-outline-variant/50 shadow-sm">Indie Music</span>
+<span class="bg-surface px-4 py-2 rounded-full font-label-md text-label-md text-on-surface border border-outline-variant/50 shadow-sm">Thrifting</span>
+<span class="bg-surface px-4 py-2 rounded-full font-label-md text-label-md text-on-surface border border-outline-variant/50 shadow-sm">Matcha</span>
+</div>
+</section>
+<!-- Bio -->
+<section class="bg-surface rounded-3xl p-6 border border-outline-variant/30 shadow-sm">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">About Me</h3>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+                Probably at a flea market or trying to find the best matcha in LA. Looking for someone who doesn't take themselves too seriously but takes their commitments seriously. Let's debate over an overpriced coffee.
+            </p>
+</section>
+<!-- Action Buttons -->
+<section class="flex justify-center gap-6 pt-4 pb-8">
+<button class="w-16 h-16 rounded-full bg-surface border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:border-error/50 transition-colors shadow-md">
+<span class="material-symbols-outlined text-3xl" data-icon="close">close</span>
+</button>
+<button class="w-20 h-20 rounded-full bg-gradient-to-br from-primary to-secondary-container flex items-center justify-center text-on-primary shadow-lg hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-4xl" data-icon="favorite" data-weight="fill">favorite</span>
+</button>
+<button class="w-16 h-16 rounded-full bg-surface border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-colors shadow-md">
+<span class="material-symbols-outlined text-3xl" data-icon="star">star</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar (Hidden on this specific detail view as per semantic shell rules for focused journeys, but included if needed globally. Decided to suppress based on prompt rules for details screen.) -->
+<!-- Suppressed: Task-Focused Details Screen -->
+</body></html>

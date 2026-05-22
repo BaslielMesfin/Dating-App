@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nectar - Messages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb2bd",
+                        "secondary-container": "#ff8fa3",
+                        "primary-fixed-dim": "#ffb2b8",
+                        "primary": "#b60e3d",
+                        "inverse-primary": "#ffb2b8",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#7d283c",
+                        "on-secondary-fixed": "#400014",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-surface": "#313030",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#40000f",
+                        "surface-container-highest": "#e5e2e1",
+                        "secondary-fixed": "#ffd9dd",
+                        "on-tertiary-container": "#fffbff",
+                        "surface": "#fcf9f8",
+                        "on-primary-fixed-variant": "#91002d",
+                        "surface-container": "#f0eded",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "surface-container-high": "#eae7e7",
+                        "outline-variant": "#e2bec0",
+                        "on-secondary-container": "#792539",
+                        "on-tertiary-fixed": "#25181d",
+                        "primary-container": "#da3054",
+                        "secondary": "#9b4053",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#ffdadb",
+                        "tertiary-container": "#846f75",
+                        "surface-bright": "#fcf9f8",
+                        "surface-tint": "#ba1340",
+                        "outline": "#8e6f71",
+                        "on-primary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#5a4042",
+                        "tertiary-fixed-dim": "#d9c0c7",
+                        "on-tertiary-fixed-variant": "#534248",
+                        "on-surface": "#1c1b1b",
+                        "tertiary": "#6a575d",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-low": "#f6f3f2",
+                        "on-primary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed": "#f6dce3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-sm": "8px",
+                        "stack-lg": "48px",
+                        "container-margin": "20px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Hanken Grotesk"],
+                        "headline-lg": ["Bricolage Grotesque"],
+                        "display-lg": ["Bricolage Grotesque"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-sm": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Bricolage Grotesque"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg": ["40px", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased md:hidden selection:bg-primary-container selection:text-on-primary-container">
+<header class="bg-surface flex justify-between items-center px-container-margin py-4 w-full sticky top-0 z-40 bg-surface/80 backdrop-blur-xl">
+<button class="flex items-center justify-center text-primary active:scale-95 duration-200 hover:bg-surface-container-low transition-colors rounded-full p-2 -ml-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<span class="font-display-lg text-[22px] text-primary tracking-tight">Nectar</span>
+<button class="flex items-center justify-center text-primary active:scale-95 duration-200 hover:bg-surface-container-low transition-colors rounded-full p-2 -mr-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<main class="w-full pb-32">
+<section class="px-container-margin pt-2 pb-6">
+<h1 class="font-display-lg text-display-lg text-on-background mb-stack-md tracking-tight">Messages</h1>
+<div class="relative flex items-center w-full h-14 rounded-full bg-surface-container-lowest border border-surface-variant/50 px-4 shadow-[0_8px_30px_rgba(255,178,189,0.08)]">
+<span class="material-symbols-outlined text-outline mr-3">search</span>
+<input class="bg-transparent border-none outline-none w-full font-body-md text-on-background placeholder:text-outline focus:ring-0 p-0" placeholder="Search conversations..." type="text"/>
+</div>
+</section>
+<section class="mb-stack-md">
+<h2 class="px-container-margin font-label-bold text-label-bold text-outline uppercase tracking-wider mb-stack-sm">New Sparks</h2>
+<div class="flex overflow-x-auto gap-4 px-container-margin pb-4 pt-2 scrollbar-hide snap-x">
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="relative w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary to-secondary-container">
+<img alt="New match portrait" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="A close up portrait photo of a confident young Ethiopian man with a neat beard and stylish fade haircut. He is smiling slightly, set against a bright, airy background with soft, ethereal high-key lighting indicative of a modern, premium dating app light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqngxbCPOwc1gr0FpPIpoiPNqTaAv3sEekqSYS69W13MhWL0j3vMaH9Pggh3RcSau_Mnqjz2DIlCkKoNff83o1frjxlDbOCnxdUrMClMYbvR07PKFOtTgbA1ZxZ6PKOGHf1giE0TOLqO2JUgaAQOCz_RtcLkbiTdLi2kyaXPjKaVmkDaEv_kVzQI9pQsoAIQ4AvYQY4abmBSDbb3oiormZw9UO_Hv953A1WW6FXjyQ_ouHgQBFUEPrvCXws0J7R7vHJ-z1wXEe3tM"/>
+</div>
+<span class="font-body-sm text-[12px] font-bold text-on-background">Dawit</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="relative w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary to-secondary-container">
+<img alt="New match portrait" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="A vibrant, luminous portrait of a beautiful Ethiopian woman in her twenties laughing. She has voluminous natural hair and is bathed in soft, diffused golden hour sunlight. The overall visual style is clean, optimistic, and utilizes an ethereal minimalist approach with generous whitespace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDziWniYwzlDUpWnD12CC82LbSHVqnWWt1NBlmu06NupOfpkvFqLs4DYHP7vTTp9Exbz2kMYwMrX7TSKsXb5b9mzm5pY0EMb0waWlObzzDB9XQsujyKqPz1FLT4YrD16B0GrAF9u21wSwsG0naIpcnQ2t_PQgapUehocb5lLTpkqrF1-JxHspGYHO0_2JNczRzuJ5Kr3J-Zo1H8RoMM0HeCmn0uuwlB5RwsQnxOPpVsV-vg-iF3Vuf4DxZ7Vd2__N6YbHWZBe5K5ks"/>
+</div>
+<span class="font-body-sm text-[12px] font-bold text-on-background">Betel</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="relative w-16 h-16 rounded-full p-[2px] bg-surface-variant">
+<img alt="New match portrait" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="A soft-focus portrait of a thoughtful Ethiopian man wearing a casual light-colored linen shirt. The lighting is bright and even, creating a gentle, premium feel. The background is an out-of-focus modern architectural space, aligning with an airy, elevated aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANVroddkJd3sULuCbdx0PyKteyJ3-TyH6cQwoO7BqWfZeaCt8m9A7Epzc3h6My0dywc8c77fj9FC4_Hj7zIbSiM3qadfgrCojllea19hnBOe9cl4Sf6dtRol8pBngrC_DkqupGsrODp5d8Gz_Ew3rXg69vDKJQ79QThcZwriBCKcSKGiGZqBdV7-Ug-wdGqJ4ldGMoPdkX8xMbcUMlJedinPNdb_5k-CdMMkUMQuZPk2q3TtSEAohJ-ZimnxnMPk9ghM25WhzEHZs"/>
+</div>
+<span class="font-body-sm text-[12px] font-bold text-on-background">Elias</span>
+</div>
+<div class="flex flex-col items-center gap-2 snap-start">
+<div class="relative w-16 h-16 rounded-full p-[2px] bg-surface-variant">
+<img alt="New match portrait" class="w-full h-full rounded-full object-cover border-2 border-surface" data-alt="A candid, beautifully lit portrait of an Ethiopian woman looking off-camera with a gentle smile. The image features a shallow depth of field with a very bright, almost white background, contributing to a pristine, light-mode sanctuary vibe perfect for a high-end platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV-MByzt0Hmso_1HyjgxUQw9nM2CxL_CuI3WGmzU4BDgbplM6o6_FFDE-yIaKjjlExQbEdTRJGA9E2F3GSyQTDdscvwKjbJ0N5acAL615E0VMeo3DlZbdOJ-CNZDA1RM6EkWPra3oWp6XzYRjXer_eyfWgm9q_-hCCAR8uSXj3YDg6sf370izqQelCFh7zgAmnR2ePTCVajCLND-l0OcwRA5z6XIO_5sHdabDp-3PS_7GAGyT8Jstj2KPndE17dzSUdPGLj0q_Skk"/>
+</div>
+<span class="font-body-sm text-[12px] font-bold text-on-background">Sara</span>
+</div>
+</div>
+</section>
+<section class="px-container-margin flex flex-col gap-3">
+<h2 class="font-label-bold text-label-bold text-outline uppercase tracking-wider mb-1">Conversations</h2>
+<div class="flex items-center gap-4 p-4 rounded-[20px] bg-surface-container-lowest shadow-[0_15px_40px_rgba(255,178,189,0.12)] border border-primary/5 active:scale-[0.98] transition-transform cursor-pointer">
+<div class="relative flex-shrink-0">
+<img alt="Profile of Mahlet" class="w-14 h-14 rounded-full object-cover" data-alt="A stunning, close-up portrait of a young Ethiopian woman with expressive eyes and flawless skin, lit by extremely soft, wraparound window light. The color palette is muted except for a subtle pop of warm pink on her lips, perfectly matching the UI's ethereal primary color theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3_EiZV18OEpoUZgAlJtSCLiL1c_WuFfubqi1Vs51XVsRCejtEpNKGWdLuQTMdWTKiT6axiAmA3HDl0y9DMw4kbfQkF2O0csjvpeiGoPO3aFqkpkE-kZ5DslsTx_hZpGbOrZI4rWS2goF2Glq0d43MUTGp9Lfj2QwEaTwfv8uHChDvh8VkupABhNLVAjHf8yeYk-fGZ1UwshVEZ6vueSmfQKh4xNT3311LXqZflQ4LQxTODt8EyGBWcGkR1FqHLfTxhUO78q3w8Hg"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary rounded-full border-2 border-surface-container-lowest"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-lg-mobile text-[18px] text-on-background truncate">Mahlet</span>
+<span class="px-2 py-[2px] rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-bold text-[9px] tracking-wider uppercase">Artist</span>
+</div>
+<span class="font-label-bold text-[11px] text-primary flex-shrink-0">2m</span>
+</div>
+<p class="font-body-sm text-on-background font-bold truncate">I'd love to check out that gallery with you!</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-[20px] bg-transparent active:scale-[0.98] transition-transform cursor-pointer group hover:bg-surface-container-low/50">
+<div class="relative flex-shrink-0">
+<img alt="Profile of Yonatan" class="w-14 h-14 rounded-full object-cover opacity-90 group-hover:opacity-100 transition-opacity" data-alt="A relaxed, friendly portrait of an Ethiopian man in a well-lit indoor setting, possibly a bright cafe. He is wearing a minimalist dark shirt that contrasts beautifully with the airy, high-key background. The image feels authentic, warm, and highly polished for a premium experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzU7ax0LMVif29NRhtbYIOAwNWWaiJNAPD9XfHUmEatZqBf6bFMFLwsH213_Hd31IiU9cS2O-U-5TDHVmBrDZ_Q3Uuz-NIr8QjKy86Wa6tWuijzbj8LsB3R8yN_JyyFuqoak1fXxugcKqKPEikRVrTRIovlkB87_Rids2mkeJ7qMpuEI8IzB_rGLXvmlDe1cY82HjY5q0G5xDoc8uUyoMZR6V_U806XcHraEApxJ8fQqIFP7QxweeiKOpH8b6AkNWwEFeuhV8_Km4"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-lg-mobile text-[18px] text-on-background truncate">Yonatan</span>
+<span class="px-2 py-[2px] rounded-full bg-surface-variant text-on-surface-variant font-label-bold text-[9px] tracking-wider uppercase">Tech</span>
+</div>
+<span class="font-label-bold text-[11px] text-outline flex-shrink-0">1h</span>
+</div>
+<p class="font-body-sm text-outline truncate flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline" style="font-variation-settings: 'FILL' 1;">done_all</span>
+                        Haha, that's exactly what I thought too.
+                    </p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-[20px] bg-transparent active:scale-[0.98] transition-transform cursor-pointer group hover:bg-surface-container-low/50">
+<div class="relative flex-shrink-0">
+<img alt="Profile of Kalkidan" class="w-14 h-14 rounded-full object-cover opacity-90 group-hover:opacity-100 transition-opacity" data-alt="A bright, beautiful outdoor portrait of an Ethiopian woman smiling gently. She is wearing light, flowing clothing. The background is a highly overexposed, soft-focus wash of light and sky, ensuring the subject pops out and matches a clean, ethereal minimalist design system perfectly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcL83V2yYcT7QAIuY1wF_9EZBeMIvLH6ezuSGVEr0I7R1yQS2TmMPH5EkkPjPKKka2JDNaDKRzvw8XpfLvtBko00XyFfaA_3WzllRSnpP3FmYNFpAfGSIX-eetKhabXdkxsSxWmoZKvWap60LL8W0HNtit4ecMg7JX8D-ZtAF4jNAbW56kp6ugxx06tGxfDfNEhXAz2wLpSXe1lE1uF-HvubHtwqt2c81VUjWOf-cbuhCQwSo1U2KwvYLfswcf0a27_IHGoS5pcvQ"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-lg-mobile text-[18px] text-on-background truncate">Kalkidan</span>
+<span class="px-2 py-[2px] rounded-full bg-surface-variant text-on-surface-variant font-label-bold text-[9px] tracking-wider uppercase">Introvert</span>
+</div>
+<span class="font-label-bold text-[11px] text-outline flex-shrink-0">Yesterday</span>
+</div>
+<p class="font-body-sm text-outline truncate flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">done</span>
+                        Sounds like a plan. See you then.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-surface-container/80 backdrop-blur-xl border-t border-outline-variant/20 shadow-[0_-10px_30px_rgba(242,100,45,0.08)]">
+<div class="flex justify-around items-center w-full px-4 py-3 pb-safe">
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 active:scale-90 duration-300 ease-out hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-1">favorite</span>
+<span class="font-label-sm text-[10px] font-bold">Matches</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 active:scale-90 duration-300 ease-out hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-1">MapPinLine</span>
+<span class="font-label-sm text-[10px] font-bold">Interested</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container/10 text-primary rounded-2xl p-2 active:scale-90 duration-300 ease-out hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span class="font-label-sm text-[10px] font-bold">Messages</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 active:scale-90 duration-300 ease-out hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-sm text-[10px] font-bold">Profile</span>
+</button>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Relationship Goals</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&amp;family=Hanken+Grotesk:wght@400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb2bd",
+                        "secondary-container": "#ff8fa3",
+                        "primary-fixed-dim": "#ffb2b8",
+                        "primary": "#b60e3d",
+                        "inverse-primary": "#ffb2b8",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#7d283c",
+                        "on-secondary-fixed": "#400014",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-surface": "#313030",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#40000f",
+                        "surface-container-highest": "#e5e2e1",
+                        "secondary-fixed": "#ffd9dd",
+                        "on-tertiary-container": "#fffbff",
+                        "surface": "#fcf9f8",
+                        "on-primary-fixed-variant": "#91002d",
+                        "surface-container": "#f0eded",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "surface-container-high": "#eae7e7",
+                        "outline-variant": "#e2bec0",
+                        "on-secondary-container": "#792539",
+                        "on-tertiary-fixed": "#25181d",
+                        "primary-container": "#da3054",
+                        "secondary": "#9b4053",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#ffdadb",
+                        "tertiary-container": "#846f75",
+                        "surface-bright": "#fcf9f8",
+                        "surface-tint": "#ba1340",
+                        "outline": "#8e6f71",
+                        "on-primary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#5a4042",
+                        "tertiary-fixed-dim": "#d9c0c7",
+                        "on-tertiary-fixed-variant": "#534248",
+                        "on-surface": "#1c1b1b",
+                        "tertiary": "#6a575d",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-low": "#f6f3f2",
+                        "on-primary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed": "#f6dce3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-sm": "8px",
+                        "stack-lg": "48px",
+                        "container-margin": "20px",
+                        "gutter": "16px",
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Hanken Grotesk"],
+                        "headline-lg": ["Bricolage Grotesque"],
+                        "display-lg": ["Bricolage Grotesque"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-sm": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Bricolage Grotesque"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg": ["40px", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Custom soft shadow for ethereal feel */
+        .ethereal-shadow {
+            box-shadow: 0px 20px 40px rgba(255, 77, 109, 0.04);
+        }
+        
+        .ethereal-shadow-active {
+            box-shadow: 0px 10px 30px rgba(182, 14, 61, 0.15);
+        }
+
+        /* Hide scrollbar for clean horizontal scrolls */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md antialiased md:items-center md:justify-center md:bg-surface-container-low">
+<!-- Mobile Container (Center on Web) -->
+<main class="w-full max-w-[428px] bg-background min-h-screen flex flex-col relative md:shadow-2xl md:rounded-3xl md:min-h-[850px] md:overflow-hidden md:border md:border-surface-variant/30">
+<!-- Top App Bar (Transactional/Onboarding - No global nav shell) -->
+<header class="flex justify-between items-center px-container-margin py-4 w-full bg-surface">
+<button aria-label="Go back" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">arrow_back</span>
+</button>
+<!-- Progress Bar -->
+<div class="flex-1 mx-4 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-3/5"></div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center font-label-bold text-label-bold text-on-surface-variant cursor-pointer">
+                Skip
+            </div>
+</header>
+<!-- Content Canvas -->
+<div class="flex-1 flex flex-col px-container-margin pt-stack-sm pb-stack-lg z-10">
+<!-- Header Section -->
+<div class="mb-stack-md text-center md:text-left mt-stack-md">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background md:font-headline-lg md:text-headline-lg mb-2">What are you looking for?</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Being clear helps us find better matches.</p>
+</div>
+<!-- Goal Selection Cards (Bento Grid Style) -->
+<div class="grid grid-cols-2 gap-4 mb-stack-lg">
+<!-- Card 1: Selected State -->
+<button class="relative bg-surface-container-lowest rounded-2xl p-5 border-2 border-primary ethereal-shadow-active text-left group transition-all duration-300 flex flex-col h-[160px]">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mb-auto text-primary">
+<span class="material-symbols-outlined fill-icon text-2xl">favorite</span>
+</div>
+<div class="absolute top-4 right-4 w-6 h-6 bg-primary rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-on-primary text-[14px] fill-icon">check</span>
+</div>
+<h3 class="font-body-md text-body-md font-semibold text-on-background mt-4">Serious relationship</h3>
+</button>
+<!-- Card 2: Unselected State -->
+<button class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/30 ethereal-shadow hover:border-primary/40 text-left group transition-all duration-300 flex flex-col h-[160px]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-auto text-on-surface-variant group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">diversity_1</span>
+</div>
+<div class="absolute top-4 right-4 w-6 h-6 border-2 border-outline-variant/50 rounded-full group-hover:border-primary/40 transition-colors"></div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface-variant group-hover:text-on-background mt-4">Open to marriage</h3>
+</button>
+<!-- Card 3: Unselected State -->
+<button class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/30 ethereal-shadow hover:border-primary/40 text-left group transition-all duration-300 flex flex-col h-[160px]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-auto text-on-surface-variant group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">local_cafe</span>
+</div>
+<div class="absolute top-4 right-4 w-6 h-6 border-2 border-outline-variant/50 rounded-full group-hover:border-primary/40 transition-colors"></div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface-variant group-hover:text-on-background mt-4 leading-tight">Friendship that could become more</h3>
+</button>
+<!-- Card 4: Unselected State -->
+<button class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/30 ethereal-shadow hover:border-primary/40 text-left group transition-all duration-300 flex flex-col h-[160px]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-auto text-on-surface-variant group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">explore</span>
+</div>
+<div class="absolute top-4 right-4 w-6 h-6 border-2 border-outline-variant/50 rounded-full group-hover:border-primary/40 transition-colors"></div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface-variant group-hover:text-on-background mt-4">Still figuring it out</h3>
+</button>
+</div>
+<!-- Long Distance Toggle -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/20 ethereal-shadow flex items-center justify-between mt-auto mb-stack-md">
+<div class="flex-1 pr-4">
+<h4 class="font-body-md text-body-md font-semibold text-on-background">I'm open to long distance</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Show me people outside my area</p>
+</div>
+<!-- Custom Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-12 h-6 bg-surface-variant rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary shadow-sm"></div>
+</label>
+</div>
+<!-- Bottom Action Button -->
+<div class="mt-auto pt-4 w-full bg-background pb-safe">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-bold text-label-bold py-4 rounded-xl shadow-[0_10px_20px_rgba(182,14,61,0.2)] active:scale-[0.98] transition-transform flex items-center justify-center uppercase tracking-widest">
+                    Continue
+                </button>
+</div>
+</div>
+<!-- Ambient Bottom Glow -->
+<div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent pointer-events-none z-0"></div>
+</main>
+</body></html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Own Profile - Nectar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed-dim": "#ffb2bd",
+                      "secondary-container": "#ff8fa3",
+                      "primary-fixed-dim": "#ffb2b8",
+                      "primary": "#b60e3d",
+                      "inverse-primary": "#ffb2b8",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed-variant": "#7d283c",
+                      "on-secondary-fixed": "#400014",
+                      "error-container": "#ffdad6",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e5e2e1",
+                      "inverse-surface": "#313030",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed": "#40000f",
+                      "surface-container-highest": "#e5e2e1",
+                      "secondary-fixed": "#ffd9dd",
+                      "on-tertiary-container": "#fffbff",
+                      "surface": "#fcf9f8",
+                      "on-primary-fixed-variant": "#91002d",
+                      "surface-container": "#f0eded",
+                      "surface-container-lowest": "#ffffff",
+                      "on-background": "#1c1b1b",
+                      "surface-container-high": "#eae7e7",
+                      "outline-variant": "#e2bec0",
+                      "on-secondary-container": "#792539",
+                      "on-tertiary-fixed": "#25181d",
+                      "primary-container": "#da3054",
+                      "secondary": "#9b4053",
+                      "inverse-on-surface": "#f3f0ef",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#ffdadb",
+                      "tertiary-container": "#846f75",
+                      "surface-bright": "#fcf9f8",
+                      "surface-tint": "#ba1340",
+                      "outline": "#8e6f71",
+                      "on-primary-container": "#fffbff",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#5a4042",
+                      "tertiary-fixed-dim": "#d9c0c7",
+                      "on-tertiary-fixed-variant": "#534248",
+                      "on-surface": "#1c1b1b",
+                      "tertiary": "#6a575d",
+                      "surface-dim": "#dcd9d9",
+                      "surface-container-low": "#f6f3f2",
+                      "on-primary": "#ffffff",
+                      "background": "#fcf9f8",
+                      "tertiary-fixed": "#f6dce3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "24px",
+                      "stack-sm": "8px",
+                      "stack-lg": "48px",
+                      "container-margin": "20px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "label-bold": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "display-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bricolage Grotesque"
+                      ]
+              },
+              "fontSize": {
+                      "label-bold": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.03em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 20px); }
+        .glass-glow {
+            box-shadow: 0px 20px 40px rgba(255, 77, 109, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-[100px] md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface font-headline-lg-mobile text-headline-lg-mobile docked full-width top-0 bg-surface dark:bg-surface flat no shadows flex justify-between items-center px-container-padding-mobile py-4 w-full sticky z-40 hidden md:flex">
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-xl text-headline-xl text-primary dark:text-primary-fixed tracking-tight">Nectar</h1>
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-2xl mx-auto md:pt-8 px-0 md:px-container-margin w-full">
+<!-- Profile Completeness Banner -->
+<section class="bg-surface-container-lowest rounded-xl md:rounded-2xl p-6 mx-container-margin md:mx-0 mt-6 mb-stack-lg glass-glow">
+<div class="flex justify-between items-end mb-4">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">Your Profile is 80% Complete</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Add more photos to increase your visibility and matches.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome" data-weight="fill" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 mb-4">
+<div class="bg-gradient-to-r from-primary to-secondary h-2 rounded-full" style="width: 80%"></div>
+</div>
+<button class="w-full py-3 px-6 rounded-full bg-primary text-on-primary font-label-bold text-label-bold tracking-wider hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+<span>Complete Profile</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</section>
+<!-- Hero Photo & Details -->
+<section class="relative w-full aspect-[4/5] md:aspect-video md:rounded-3xl overflow-hidden mb-stack-lg group">
+<img alt="Profile Hero Image" class="w-full h-full object-cover" data-alt="A portrait of a young Ethiopian woman looking slightly off-camera with a gentle, confident smile. The setting is bright and ethereal, illuminated by high-key, soft white lighting typical of a modern light-mode aesthetic. She is wearing stylish, minimalist clothing that complements the airy, fresh vibe. The background is slightly out of focus, featuring soft, luminous layers of whites and pale neutrals, avoiding dark shadows to maintain an optimistic and sophisticated romanticism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDviGRkHYMcXai7yKTHwa4LSaldvA05xj134nexHLzJuCGogxCwr2Ar1Uv5J6XzSFr3RMS21jEAfb1fHnzQHf6f3KkeLM_d8PQIroVJUXhN-9JO_84gBb7Q0J8rQLniNIJz-mkob4lHFfV9ec2B1vz9vyuh39w1JWs9HmZoi7WAw2h7xnX5heIBzTaZI-xfaB_EREBtzOJed75nGAQ9tFM8keSQFbudIf5Pfz8plxN2mWU8AI8xhbXtPb-sFyjyomrQ_DS4nw9znZ8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent flex flex-col justify-end p-6 md:p-8">
+<div class="flex justify-between items-end">
+<div>
+<h1 class="font-display-lg text-display-lg text-white mb-2 flex items-center gap-3">
+                            Lulit, 26
+                            <span class="material-symbols-outlined text-primary-fixed-dim text-2xl" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+</h1>
+<p class="font-body-md text-body-md text-white/90 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Addis Ababa, ET
+                        </p>
+</div>
+<button class="bg-surface/20 backdrop-blur-md border border-white/30 text-white p-4 rounded-full hover:bg-surface/30 transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bio Section -->
+<section class="px-container-margin md:px-0 mb-stack-lg">
+<div class="bg-surface-container-lowest rounded-3xl p-8 glass-glow relative">
+<button class="absolute top-6 right-6 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">About Me</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Software engineer by day, amateur photographer by weekend. I love finding hidden cafes in Bole and exploring new trails. Looking for someone who appreciates deep conversations and isn't afraid to try new things.
+                </p>
+</div>
+</section>
+<!-- Bento Grid: Traits & Personality -->
+<section class="px-container-margin md:px-0 mb-stack-lg">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span>
+                Vibe &amp; Personality
+            </h3>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<!-- Personality Type -->
+<div class="col-span-2 md:col-span-1 bg-surface-container-low rounded-2xl p-6 flex flex-col justify-between aspect-square glass-glow group relative cursor-pointer hover:bg-surface-container transition-colors">
+<button class="absolute top-4 right-4 text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+</button>
+<div>
+<span class="text-xs font-label-bold text-label-bold text-primary tracking-wider uppercase mb-2 block">Myers-Briggs</span>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">ENFP</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The Campaigner. Enthusiastic, creative, and sociable free spirit.</p>
+</div>
+<!-- Basic Info Chips -->
+<div class="col-span-2 md:col-span-2 grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex items-center gap-3 glass-glow">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="work">work</span>
+<span class="font-body-sm text-body-sm text-on-surface">Software Eng</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex items-center gap-3 glass-glow">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="school">school</span>
+<span class="font-body-sm text-body-sm text-on-surface">AAU Alum</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex items-center gap-3 glass-glow">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="height">height</span>
+<span class="font-body-sm text-body-sm text-on-surface">165 cm</span>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex items-center gap-3 glass-glow">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="fitness_center">fitness_center</span>
+<span class="font-body-sm text-body-sm text-on-surface">Active</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Preview: Compatibility DNA -->
+<section class="px-container-margin md:px-0 mb-stack-lg">
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="tune">tune</span>
+                    Your Dating DNA
+                </h3>
+<button class="text-primary font-label-bold text-label-bold hover:underline">Edit Preferences</button>
+</div>
+<div class="bg-surface-container-lowest rounded-3xl p-6 md:p-8 glass-glow space-y-8">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 border-b border-surface-variant pb-4">This is a preview of how your preferences align with potential matches.</p>
+<!-- Slider Item 1 -->
+<div>
+<div class="flex justify-between font-label-bold text-label-bold text-on-surface mb-4">
+<span>Introverted</span>
+<span class="text-primary">Extroverted</span>
+</div>
+<div class="relative h-2 w-full bg-surface-variant rounded-full">
+<div class="absolute top-1/2 -translate-y-1/2 left-[80%] w-6 h-6 bg-gradient-to-br from-primary to-secondary rounded-full shadow-md flex items-center justify-center border-2 border-white -ml-3">
+<div class="w-2 h-2 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Slider Item 2 -->
+<div>
+<div class="flex justify-between font-label-bold text-label-bold text-on-surface mb-4">
+<span>Spontaneous</span>
+<span>Planner</span>
+</div>
+<div class="relative h-2 w-full bg-surface-variant rounded-full">
+<div class="absolute top-1/2 -translate-y-1/2 left-[40%] w-6 h-6 bg-surface border-2 border-outline-variant rounded-full shadow-sm flex items-center justify-center -ml-3">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interests with Photos -->
+<section class="px-container-margin md:px-0 mb-stack-lg">
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Passions &amp; Interests</h3>
+<button class="text-primary font-label-bold text-label-bold hover:underline">Add More</button>
+</div>
+<div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-container-margin px-container-margin md:mx-0 md:px-0 no-scrollbar">
+<!-- Interest Card 1 -->
+<div class="snap-center shrink-0 w-48 aspect-[3/4] rounded-2xl overflow-hidden relative group">
+<img alt="Coffee culture" class="w-full h-full object-cover" data-alt="A close-up shot of two cups of expertly poured latte art resting on a rustic wooden table in a bright, airy cafe setting. The lighting is soft and ethereal, emphasizing the light-mode aesthetic. A hint of a minimalist plant is visible in the luminous, blurred background. The image evokes a sense of sophisticated, optimistic romanticism, fitting a premium, personality-first dating app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvnkpz1AxCeN-zEDSWAt_heEyaJ4c5QTx0gEAY2yoztle_goKFaEOO2koDdelHb4zBEmjR7rWjJoNmEwGjF3vAauBUS_1wMrHEA2BCOihK5lS9hj-A1NLwGnzO3P_CrhZrWP70BH351hhwrokxCnSJH92IaRdm6CVXIWXcMe5Yc7thxAM963vYXqfcXAYjzN0cbM_Ja8S4o2a_sBp0akhnwEtKxAr3jHImUvDxWxSAYxxDv3mk8CG1eiMyiib1wVXLA6kOdBtbfSY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+<span class="font-label-bold text-label-bold text-white bg-white/20 backdrop-blur-sm py-1 px-3 rounded-full">Coffee Culture</span>
+</div>
+</div>
+<!-- Interest Card 2 -->
+<div class="snap-center shrink-0 w-48 aspect-[3/4] rounded-2xl overflow-hidden relative group">
+<img alt="Photography" class="w-full h-full object-cover" data-alt="A stylish, vintage film camera sitting on a clean, white surface next to a few scattered, slightly overlapping photo prints. The scene is bathed in bright, soft natural light, creating an ethereal minimalism. The background is pure and uncluttered, enhancing the luminous, fresh vibe of the overall design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJLID0ycQojcDvdOb4n7JWHgw2kF81WU-J5Ybv9fHTKAoCjzD_uupADRxiboiXPLgFhWc8RvafOwJ-jX27H4DrO9tx6lN6cUDKWYW3D2cA5hclLQAiJDsWqV778J87hrLENG6nzfu-gvBwKhtCxNU1o0Z83CMRag2uKVBZ_hnUloB3SHOAqBbRmCq5iD6yxVzQRkvbQTeScJV9SOQifDCnpbrxJU2qbDW5qGvyBHAp5fJgbRrndmBh5H6KpQVznAB7eIlCC1GpgUE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+<span class="font-label-bold text-label-bold text-white bg-white/20 backdrop-blur-sm py-1 px-3 rounded-full">Photography</span>
+</div>
+</div>
+<!-- Add Interest Placeholder -->
+<div class="snap-center shrink-0 w-48 aspect-[3/4] rounded-2xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center gap-2 cursor-pointer hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface-variant">Add Interest</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container/80 dark:bg-surface-container-highest/80 backdrop-blur-xl fixed bottom-0 w-full z-50 rounded-t-[24px] border-t border-outline-variant/20 shadow-[0_-10px_30px_rgba(242,100,45,0.08)] flex justify-around items-center px-4 py-3 pb-safe md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-2 hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="favorite">favorite</span>
+<span class="font-label-sm text-label-sm text-[10px]">Matches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-2 hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="sparkling_wines">MapPinLine</span>
+<span class="font-label-sm text-label-sm text-[10px]">Interested</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-2 hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-label-sm text-label-sm text-[10px]">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container/10 dark:bg-primary-container/20 text-primary dark:text-primary-fixed-dim rounded-2xl p-2 hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm text-[10px] font-bold">Profile</span>
+</a>
+</nav>
+</body></html>
